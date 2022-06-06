@@ -1,0 +1,21 @@
+Relevant changes in v22 (compared to v21):
+
+- The following cmdlets were removed starting in version 22.0.20:
+  - `Save-SqlMigrationReport`: The cmdlet did not seem very useful and had the disadvantage of pulling in a ton of dependencies on packaged not available on nuget.org. I doubt it will ever come back.
+  
+- PSDrive roots permanently removed:
+  - `SQLSERVER:\DAC`: it had been broken for several years.
+  - `SQLSERVER:\Utility`: ancient/obsolete UCP funcionality. Not sure it was actually working. 
+ 
+- PSDrive roots removed (may come back, if there's interest)
+  - `SQLSERVER:\SSIS`: required one or more DLLs that are not available on nuget.org (and not even available at the time v22.0.20 went out). Would be interesting to see if people actually miss it.
+
+- More cmdlets ported over to PS7:
+  - `Invoke-PolicyEvaluation`
+  - `Test-SqlAvailabilityGroup`
+  - `Test-SqlAvailabilityReplica`
+  - `Test-SqlDatabaseReplicaState`
+  - `Enable-SqlAlwaysOn`: see https://github.com/microsoft/SQLServerPSModule/issues/4
+  - `Disable-SqlAlwaysOn`: see https://github.com/microsoft/SQLServerPSModule/issues/4
+  
+
