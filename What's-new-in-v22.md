@@ -17,5 +17,9 @@ Relevant changes in v22 (compared to v21):
   - `Test-SqlDatabaseReplicaState`
   - `Enable-SqlAlwaysOn`: see https://github.com/microsoft/SQLServerPSModule/issues/4
   - `Disable-SqlAlwaysOn`: see https://github.com/microsoft/SQLServerPSModule/issues/4
-  
+  - All the Always Encrypted cmdlets
+  - All the AS cmdlets (they were available only in preview versions of v21)
+
+TODO: <there's more that may need to be added here>
+ 
 
