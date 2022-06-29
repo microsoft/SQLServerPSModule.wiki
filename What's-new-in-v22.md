@@ -2,6 +2,13 @@ Relevant changes in v22 (compared to v21):
 
 - The following cmdlets were removed starting in version 22.0.20:
   - `Save-SqlMigrationReport`: The cmdlet did not seem very useful and had the disadvantage of pulling in a ton of dependencies on packaged not available on nuget.org. I doubt it will ever come back.
+
+  - `Add-SqlFirewallRule` - cmdlet ceased to work several years ago
+  - `Remove-SqlFirewallRule` - cmdlet ceased to work several years ago
+  - `Set-SqlAuthenticationMode` - cmdlet ceased to work several years ago
+  - `Set-SqlNetworkConfiguration` - cmdlet ceased to work several years ago
+  - `Start-SqlInstance` - cmdlet ceased to work several years ago
+  - `Stop-SqlInstance.md` - cmdlet ceased to work several years ago
   
 - PSDrive roots permanently removed:
   - `SQLSERVER:\DAC`: it had been broken for several years.
@@ -19,6 +26,9 @@ Relevant changes in v22 (compared to v21):
   - `Disable-SqlAlwaysOn`: see https://github.com/microsoft/SQLServerPSModule/issues/4
   - All the Always Encrypted cmdlets
   - All the AS cmdlets (they were available only in preview versions of v21)
+
+- Update cmdlets
+  - New-SqlAvailabilityGroup: see https://github.com/microsoft/SQLServerPSModule/issues/6
 
 TODO: <there's more that may need to be added here>
  
