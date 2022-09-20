@@ -1,4 +1,4 @@
-Relevant changes in v22 (compared to v21):
+# Relevant changes in v22 (compared to v21):
 
 - The following cmdlets were removed starting in version 22.0.20:
   - `Save-SqlMigrationReport`: The cmdlet did not seem very useful and had the disadvantage of pulling in a ton of dependencies on packaged not available on nuget.org. I doubt it will ever come back.
