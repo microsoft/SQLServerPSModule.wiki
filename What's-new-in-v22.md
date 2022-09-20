@@ -30,6 +30,8 @@ Relevant changes in v22 (compared to v21):
 - Update cmdlets
   - New-SqlAvailabilityGroup: see https://github.com/microsoft/SQLServerPSModule/issues/6
 
-TODO: <there's more that may need to be added here>
- 
+# New in v22.0.30
+  - Migration to Microsoft.Data.SqlClient 4.1.0
+  - Refreshed Sql Assessment cmdlets
+  - Added missing `Enable-SlqAlwaysOn` / `Disable-SlqAlwaysOn` on PS7 
 
