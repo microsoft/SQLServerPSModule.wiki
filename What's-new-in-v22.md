@@ -19,19 +19,26 @@
 
 - More cmdlets ported over to PS7:
   - `Invoke-PolicyEvaluation`
-  - `Test-SqlAvailabilityGroup`
-  - `Test-SqlAvailabilityReplica`
-  - `Test-SqlDatabaseReplicaState`
   - `Enable-SqlAlwaysOn`: see https://github.com/microsoft/SQLServerPSModule/issues/4
   - `Disable-SqlAlwaysOn`: see https://github.com/microsoft/SQLServerPSModule/issues/4
   - All the Always Encrypted cmdlets
   - All the AS cmdlets (they were available only in preview versions of v21)
 
-- Update cmdlets
+- Updated cmdlets
   - New-SqlAvailabilityGroup: see https://github.com/microsoft/SQLServerPSModule/issues/6
+
+- Cmdlets only availale in PS5 (still):
+  - `Test-SqlAvailabilityGroup`
+  - `Test-SqlAvailabilityReplica`
+  - `Test-SqlDatabaseReplicaState`
+  They would require porting `Microsoft.SqlServer.Management.HadrDmf` to net6.0, which is not done available yet.
 
 # New in v22.0.30
   - Migration to Microsoft.Data.SqlClient 4.1.0
   - Refreshed Sql Assessment cmdlets
   - Added missing `Enable-SlqAlwaysOn` / `Disable-SlqAlwaysOn` on PS7 
 
+# New in v22.0.??
+  - Migration to Microsoft.Data.SqlClient 5.0.1
+  - New AE cmdlets (TBD)
+  - Removal of the dependency on Microsoft.SqlServer.BatchParser.dll (native 64bit dll); now both PS5.x and PS7.x Invoke-Sqlcmd share the same dependency on Microsoft.SqlTools.ManagedBatchParser.dll (fully managed). Please, report possible incompatibilities that may be found.
