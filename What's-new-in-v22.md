@@ -38,7 +38,10 @@
   - Refreshed Sql Assessment cmdlets
   - Added missing `Enable-SlqAlwaysOn` / `Disable-SlqAlwaysOn` on PS7 
 
-# New in v22.0.??
-  - Migration to Microsoft.Data.SqlClient 5.0.1
-  - New AE cmdlets (TBD)
+# New in v22.0.49 **BREAKING CHANGES **
+  - Migration to Microsoft.Data.SqlClient 5.0.1. See [#12](https://github.com/microsoft/SQLServerPSModule/issues/12)
+    - In `Invoke-Sqlcmd` the old `-EncryptConnection` is essentially always (implicitly set) by the Microsoft.Data.SqlClient (the driver) for better security. If you trust the connection, or you want to emulate the behavior of `Invoke-Sqlcmd` in v21, then you need to pass the new `-TrustServerCertificate`.
+    - Invoke-Sqlcmd accepts a new parameter `-HostNameInCertificate` which maps to the same parameter in the Microsoft.Data.SqlClient connection string. See https://learn.microsoft.com/en-us/sql/connect/ado-net/connection-string-syntax?view=sql-server-ver16#hostnameincertificate for details.
+    - Invoke-Sqlcmd accepts a new parameter `-Encrypt` which maps to the `Encrypt` property in the Microsoft.Data.SqlClient connection string. 
+  - New AE cmdlets (TBD) - I'll add a link to the blob that has more details.
   - Removal of the dependency on Microsoft.SqlServer.BatchParser.dll (native 64bit dll); now both PS5.x and PS7.x Invoke-Sqlcmd share the same dependency on Microsoft.SqlTools.ManagedBatchParser.dll (fully managed). Please, report possible incompatibilities that may be found.
