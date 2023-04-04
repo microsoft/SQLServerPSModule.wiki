@@ -43,7 +43,7 @@
     - In `Invoke-Sqlcmd` the old `-EncryptConnection` is essentially always (implicitly set) by the Microsoft.Data.SqlClient (the driver) for better security. If you trust the connection, or you want to emulate the behavior of `Invoke-Sqlcmd` in v21, then you need to pass the new `-TrustServerCertificate`.
     - Invoke-Sqlcmd accepts a new parameter `-HostNameInCertificate` which maps to the same parameter in the Microsoft.Data.SqlClient connection string. See https://learn.microsoft.com/en-us/sql/connect/ado-net/connection-string-syntax?view=sql-server-ver16#hostnameincertificate for details.
     - Invoke-Sqlcmd accepts a new parameter `-Encrypt` which maps to the `Encrypt` property in the Microsoft.Data.SqlClient connection string. 
-  - Always Encrypted cmdlets. As of v22, all the AE cmdlets are available on PS7. There's been a lot of improvements around these. Please, follow @Pietervanhove to know more.  
+  - Always Encrypted cmdlets. As of v22, all the AE cmdlets are available on PS7. There's been a lot of improvements around these. Please, follow @Pietervanhove to know more.
    - Removal of the dependency on Microsoft.SqlServer.BatchParser.dll (native 64bit dll); now both PS5.x and PS7.x Invoke-Sqlcmd share the same dependency on Microsoft.SqlTools.ManagedBatchParser.dll (fully managed). Please, report possible incompatibilities that may be found.
 
 # New in v22.0.59
