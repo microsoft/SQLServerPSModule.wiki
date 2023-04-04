@@ -50,4 +50,5 @@
   - v22.0 GA release (4/4/2023)
   - Fixed Invoke-SqlNotebook cmdlet to property support `-HostNameInCertificate`, `-TrustServerCertificate`, and `-Encrypt`
   - More more and more cmdlets aware of `-HostNameInCertificate`, `-TrustServerCertificate`, `-Encrypt`, and `-AccessToken`.
-  - Invoke-Sqlcmd: fixed issue in `-DisableVariables` (not working in some cases); made `-Variables` accept a dictionary/hashtable for better usability
+  - Invoke-Sqlcmd: fixed issue in `-DisableVariables` (not working in some cases); made `-Variables` accept a dictionary/hashtable for better usability.
+  - Analysis Services cmdlets available on PS7 in a non-preview release of the module.
