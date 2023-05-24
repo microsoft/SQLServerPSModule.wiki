@@ -8,7 +8,7 @@
   - `Set-SqlAuthenticationMode` - cmdlet ceased to work several years ago
   - `Set-SqlNetworkConfiguration` - cmdlet ceased to work several years ago
   - `Start-SqlInstance` - cmdlet ceased to work several years ago
-  - `Stop-SqlInstance.md` - cmdlet ceased to work several years ago
+  - `Stop-SqlInstance` - cmdlet ceased to work several years ago
   
 - PSDrive roots permanently removed:
   - `SQLSERVER:\DAC`: it had been broken for several years.
