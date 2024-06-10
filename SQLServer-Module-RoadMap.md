@@ -1,10 +1,9 @@
-The idea is to eventually open source the SQL PowerShell module here on GitHub.
+Our goal is to eventually open source the SQL PowerShell module here on GitHub.
 
 # The envisioned progression
   - v22
-    - As of December 2022, version 22 is in preview 
-    - This GitHub repo is now public (and there is no source code at this time) to allow users to log issues and so we can engage with the community.
-    - We will look to GA version 22 in early 2023 [v22.0.59 was the GA release and was published to the PSGallery on 4/4/2023 UTC]
+    - On April 4, 2023 we released version 22.0.59 as Generally Available.
+    - The next release of v22 will remove all SqlVulnerabilityAssessment cmdlets.  Customers that still need to use these cmdlets should use v22.0.59 or earlier. These cmdlets are being removed as they do not consume findings from Defender for Cloud, and updates are not received in real time, which may cause inconsistencies compared to the updated findings from Defender for Cloud. To prevent further confusion and inconsistencies in customers' database security experiences, we will remove all SqlVulnerabilityAssessment cmdlets in the next release.
 
   - v23
     - The version 23 will be the first release of the module out of GitHub (we will add source code at that time).
