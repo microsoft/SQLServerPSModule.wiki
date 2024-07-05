@@ -14,6 +14,7 @@ Version 22.3.0 of the module was released on July 4th, 2024 ("Independence Day R
 
 **Bug fixes:**
 - Set-SqlColumnEncryption cmdlet is not propagating the access token to Always Encrypted. See issue [#80](https://github.com/microsoft/SQLServerPSModule/issues/80).
+- Constraints and Clustered Index on the table are lost after performing In-Place encryption.
 - Relaxed mininum required version to use the module from PS 7.2.1 to PS7.2.0, to unblock running PS7 on Azure Automation. See issue [#72](https://github.com/microsoft/SQLServerPSModule/issues/72).
 - Add-SqlLogin now works when targeting SQL Azure DB. See issue [#79](https://github.com/microsoft/SQLServerPSModule/issues/79).
 - Fixed issues in Read-SqlTableData/Read-SqlViewData/Write-SqlTableData/Get-SqlDatatabase where using the `-AccessToken` parameter was not working in some scenarios. See issue [#66](https://github.com/microsoft/SQLServerPSModule/issues/66).
