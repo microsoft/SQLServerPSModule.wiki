@@ -10,7 +10,7 @@ Version 22.3.0 of the module was released on July 4th, 2024 ("Independence Day R
 - Aligned the dependencies on Azure SDK to what the Az.Account/Az.Resources/etc modules are currently shipping: this should mitigate most issues that have been reported over the time (it's not a definitive fix, but hopefully a reasonable compromise for the time being)
 
 **Cmdlets removal:**
-- As mentioned in issue [#84](https://github.com/microsoft/SQLServerPSModule/issues/84) the `Sql Vulnerability Assessment Cmdlets` were removed. This is aligned to what happened in [SSMS 19.1](https://learn.microsoft.com/sql/relational-databases/security/sql-vulnerability-assessment?view=sql-server-ver16#removal-of-the-sql-vulnerability-assessment-in-sql-server-management-studio-191)
+- The `Sql Vulnerability Assessment Cmdlets` were removed, as documented in issue [#84](https://github.com/microsoft/SQLServerPSModule/issues/84). This aligns with removal of the SQL Vulnerability Assessment in [SSMS 19.1](https://learn.microsoft.com/sql/relational-databases/security/sql-vulnerability-assessment?view=sql-server-ver16#removal-of-the-sql-vulnerability-assessment-in-sql-server-management-studio-191).
 
 **Bug fixes:**
 - Set-SqlColumnEncryption cmdlet is not propagating the access token to Always Encrypted. See issue [#80](https://github.com/microsoft/SQLServerPSModule/issues/80).
