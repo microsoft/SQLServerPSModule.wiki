@@ -1,4 +1,4 @@
-Version 22.4.5.1 of the module was released on June 6th, 2025.
+Version 22.4.5.1 of the module was released on June 17th, 2025.
 
 **New Features:**
 - [Update AE cmdlets to accept both secure token as well as plaintext token](https://github.com/microsoft/SQLServerPSModule/issues/107)
